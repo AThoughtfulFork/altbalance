@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "altbalance",
+	"version": "${version}",
+	"name": "Alternate Balance",
+	"description": "Alternate Balance to Minecraft, by maya",
+	"authors": [
+		"Maya"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/altbalance/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.maya.altbalance.AlternateBalance"
+		],
+		"fabric-datagen": [
+			"net.maya.altbalance.AlternateBalanceDataGenerator"
+		],
+		"client": [
+			"net.maya.altbalance.AlternateBalanceClient"
+		]
+	},
+	"mixins": [
+		"altbalance.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
